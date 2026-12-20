@@ -35,3 +35,7 @@ IDEA: **Build → Rebuild Project** (Ctrl+F9).
 3. **SLF4J** — унифицированный фасад (интерфейс) для логирования, не зависит от реализации.
 4. **Logback** читает `logback.xml`, настраивает appender'ы (консоль, файл) и фильтры по уровню.
 5. Личные — для приватного общения, широковещательные — для общих объявлений всем.
+
+If you like a flower, you pick it.\
+If you love a flower, you water it.\
+"Lao Tzu"
